@@ -9,6 +9,8 @@ import Events from './pages/Events';
 import EventDetail from './pages/EventDetail';
 import Profile from './pages/Profile';
 import AdminDashboard from './pages/AdminDashboard';
+import AdminEventForm from './pages/AdminEventForm';
+import AdminUsers from './pages/AdminUsers';
 import NotFound from './pages/NotFound';
 
 // Route table: RootLayout is the parent route; child pages render in its <Outlet />.
@@ -30,6 +32,9 @@ export default function App() {
           {/* must be admin */}
           <Route element={<RoleRoute roles={['admin']} />}>
             <Route path="admin" element={<AdminDashboard />} />
+            <Route path="admin/events/new" element={<AdminEventForm />} />
+            <Route path="admin/events/:id/edit" element={<AdminEventForm />} />
+            <Route path="admin/users" element={<AdminUsers />} />
           </Route>
         </Route>
 

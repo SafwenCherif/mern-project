@@ -81,6 +81,7 @@ body {
 
 .nav-links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
 }
@@ -241,4 +242,122 @@ body {
 .btn-danger {
   background: #b91c1c;
   color: #ffffff;
+}
+
+/* Step 12: admin and profile pages */
+.detail-heading {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.form-card {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.form-field select,
+.form-field textarea {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 400;
+}
+
+.edit-link {
+  margin-left: 8px;
+  background: #e0e7ff;
+  color: #1e3a8a;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-label {
+  margin: 0;
+  color: #6b7280;
+}
+
+.stat-value {
+  margin: 4px 0 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+.table select {
+  padding: 6px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+/* Step 13: home hero */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-text {
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+
+.hero-actions {
+  justify-content: center;
+}
+
+/* Step 13: responsive layout for small screens */
+.navbar-inner {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .navbar-inner,
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero {
+    padding: 24px 12px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
 }

@@ -115,6 +115,11 @@ export default function EventDetail() {
         <button type="button" className="btn btn-primary" onClick={handleJoinLeave} disabled={busy}>
           {buttonLabel}
         </button>
+        {isAdmin && (
+          <Link to={'/admin/events/' + eventItem._id + '/edit'} className="btn edit-link">
+            Edit event
+          </Link>
+        )}
       </article>
 
       <section className="detail-section">
